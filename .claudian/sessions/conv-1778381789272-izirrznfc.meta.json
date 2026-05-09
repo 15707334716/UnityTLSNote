@@ -1,0 +1,23 @@
+{
+  "id": "conv-1778381789272-izirrznfc",
+  "providerId": "claude",
+  "title": "Rewrite README from notes",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778381789272,
+  "updatedAt": 1778381911313,
+  "lastResponseAt": 1778381911313,
+  "sessionId": "59766c1d-646f-4a3d-8d36-e7166183e7e5",
+  "providerState": {
+    "providerSessionId": "59766c1d-646f-4a3d-8d36-e7166183e7e5"
+  },
+  "currentNote": "README.md",
+  "usage": {
+    "model": "opus[1m]",
+    "inputTokens": 153,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 67584,
+    "contextWindow": 1000000,
+    "contextTokens": 67737,
+    "percentage": 7
+  }
+}

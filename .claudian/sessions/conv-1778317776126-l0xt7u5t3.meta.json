@@ -1,0 +1,22 @@
+{
+  "id": "conv-1778317776126-l0xt7u5t3",
+  "providerId": "claude",
+  "title": "Create standardized note organization rules",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778317776126,
+  "updatedAt": 1778317793760,
+  "lastResponseAt": 1778317785441,
+  "sessionId": "3c2b3385-ee89-4182-ba99-cb3c79c043e7",
+  "providerState": {
+    "providerSessionId": "3c2b3385-ee89-4182-ba99-cb3c79c043e7"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 115,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 19968,
+    "contextWindow": 200000,
+    "contextTokens": 20083,
+    "percentage": 10
+  }
+}

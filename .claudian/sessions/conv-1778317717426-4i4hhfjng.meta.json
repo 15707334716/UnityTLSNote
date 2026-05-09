@@ -1,0 +1,22 @@
+{
+  "id": "conv-1778317717426-4i4hhfjng",
+  "providerId": "claude",
+  "title": "Propose note organization standards",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778317717426,
+  "updatedAt": 1778317769572,
+  "lastResponseAt": 1778317759063,
+  "sessionId": "dba9752e-8194-453b-8f52-03c161a4b454",
+  "providerState": {
+    "providerSessionId": "dba9752e-8194-453b-8f52-03c161a4b454"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 94,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 23680,
+    "contextWindow": 200000,
+    "contextTokens": 23774,
+    "percentage": 12
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" --connect-timeout 5 https://github.com)",
+      "Bash(ssh -o ConnectTimeout=10 -T git@github.com)"
+    ]
+  }
+}

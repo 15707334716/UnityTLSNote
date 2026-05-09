@@ -1,0 +1,23 @@
+{
+  "id": "conv-1778221140634-oqpfau6tg",
+  "providerId": "claude",
+  "title": "Identify AI model type",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778221140637,
+  "updatedAt": 1778317236137,
+  "lastResponseAt": 1778221486436,
+  "sessionId": "6b39dd7e-d95f-4862-9f07-9764e86b5569",
+  "providerState": {
+    "providerSessionId": "6b39dd7e-d95f-4862-9f07-9764e86b5569"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 71,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 51584,
+    "contextWindow": 200000,
+    "contextTokens": 51655,
+    "percentage": 26,
+    "contextWindowIsAuthoritative": true
+  }
+}

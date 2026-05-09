@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /b \"C:\\\\Users\\\\Administrator\\\\Documents\\\\游戏开发笔记\\\\\")",
+      "Bash(dir /b /ad \"C:\\\\Users\\\\Administrator\\\\Documents\\\\游戏开发笔记\\\\\")",
+      "Bash(dir \"C:\\\\Users\\\\Administrator\\\\Documents\\\\游戏开发笔记\" /b)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Administrator\\\\Documents\\\\游戏开发笔记\" -Directory | Select-Object Name | ForEach-Object { $_.Name })",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Administrator\\\\Documents\\\\游戏开发笔记\" -File -Filter \"*.md\" | Select-Object Name | ForEach-Object { $_.Name })",
+      "Bash(cd \"C:/Users/Administrator/Documents/游戏开发笔记\" && echo \"--- 各目录文件统计 ---\" && for dir in \"00 Templates\" \"10 Projects\" \"20 Coding\" \"30 Unity\" \"30 Resources\" \"40 Daily\" \"50 Bugs\" \"70 Interview\" \"_Attachments\"; do count=$\\(find \"./$dir\" -name \"*.md\" 2>/dev/null | wc -l\\); printf \"%-20s %s 个笔记\\\\n\" \"$dir\" \"$count\"; done)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Administrator\\\\Documents\\\\Unity百科\" -Recurse -Filter \"*.md\")",
+      "Bash(Sort-Object LastWriteTime -Descending)",
+      "Bash(Select-Object -First 20 Name, LastWriteTime, DirectoryName)",
+      "Bash(find \"C:/Users/Administrator/Documents/Unity百科\" -name \"*.md\" -exec perl -i -CSD -pe 's/\\\\x{200D}//g' {} +)",
+      "Bash(find \"C:/Users/Administrator/Documents/Unity百科\" -name \"*.md\" -exec perl -i -CSD -pe 's/\\\\x{200B}//g' {} +)",
+      "Bash(echo \"=== 验证 SiYuan 标签已清除 ===\" && grep -rn \"data-type=\\\\\"text\\\\\"\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" | head -5 || echo \"✓ 所有 SiYuan HTML 标签已清除\" && echo \"=== 验证 ‍ 字符已清除 ===\" && grep -rn $'\\\\xe2\\\\x80\\\\x8d' \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" | head -5 || echo \"✓ 所有零宽字符已清除\" && echo \"=== 验证 Wiki-link 已添加 ===\" && grep -rn \"\\\\[\\\\[UG——UI系统笔记\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" && echo \"=== 验证图片嵌入已转换 ===\" && grep -rn \"!\\\\[\\\\[assets\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\")",
+      "Bash(find \"C:/Users/Administrator/Documents/Unity百科\" -name \"*.md\" -exec perl -i -CSD -0777 -pe 's/<span data-type=\"text\" style=\"background-color: var\\\\\\(--b3-[^>]*>\\(.*?\\)<\\\\/span>/$1/gs;' {} +)",
+      "Bash(find \"C:/Users/Administrator/Documents/Unity百科\" -name \"*.md\" -exec perl -i -CSD -0777 -pe 's/<span data-type=\"text\"[^>]*--b3-[^>]*>\\(.*?\\)<\\\\/span>/$1/gs;' {} +)",
+      "Bash(find \"C:/Users/Administrator/Documents/Unity百科\" -name \"*.md\" -exec perl -i -CSD -0777 -pe 's/!\\\\[.*?\\\\]\\\\\\(\\(assets\\\\/[^\\)]+\\)\\\\\\)/![[$1]]/g;' {} +)",
+      "Bash(echo \"===== 最终验证报告 =====\"\necho \"\"\necho \"1. SiYuan HTML 标签 \\(data-type=\\\\\"text\\\\\"含--b3-\\):\"\ngrep -r \"data-type=\\\\\"text\\\\\"\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" 2>/dev/null | wc -l || echo \"0\"\necho \"\"\necho \"2. 零宽字符 ‍ \\(U+200D\\):\"\ngrep -rl $'\\\\xe2\\\\x80\\\\x8d' \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" 2>/dev/null | wc -l || echo \"0\"\necho \"\"\necho \"3. 零宽空格 ​ \\(U+200B\\):\"\ngrep -rl $'\\\\xe2\\\\x80\\\\x8b' \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" 2>/dev/null | wc -l || echo \"0\"\necho \"\"\necho \"4. 标准图片链接 ![]\\(assets/ 残留:\"\ngrep -r \"!\\\\[.*\\\\]\\\\s*\\(assets/\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" 2>/dev/null | wc -l || echo \"0\"\necho \"\"\necho \"5. Obsidian Wiki图片 ![[assets/ 转换:\"\ngrep -r \"!\\\\[\\\\[assets/\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" 2>/dev/null | wc -l\necho \"\"\necho \"6. Wiki-link 交叉引用数:\"\ngrep -r \"\\\\[\\\\[UG——UI系统笔记\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" 2>/dev/null | wc -l\ngrep -r \"\\\\[\\\\[UD——Unity数据持久化笔记\" \"C:/Users/Administrator/Documents/Unity百科\" --include=\"*.md\" 2>/dev/null | wc -l)"
+    ]
+  }
+}

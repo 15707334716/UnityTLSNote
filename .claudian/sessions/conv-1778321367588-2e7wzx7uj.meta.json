@@ -1,0 +1,25 @@
+{
+  "id": "conv-1778321367588-2e7wzx7uj",
+  "providerId": "claude",
+  "title": "Fix markdown for Obsidian compatibility",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778321367588,
+  "updatedAt": 1778321454829,
+  "lastResponseAt": 1778321421258,
+  "sessionId": "024e65a3-2572-4a17-b7f5-f4a2f110b521",
+  "providerState": {
+    "providerSessionId": "024e65a3-2572-4a17-b7f5-f4a2f110b521"
+  },
+  "externalContextPaths": [
+    "C:\\Users\\Administrator\\Documents\\Unity百科"
+  ],
+  "usage": {
+    "model": "opus[1m]",
+    "inputTokens": 76,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 24192,
+    "contextWindow": 1000000,
+    "contextTokens": 24268,
+    "percentage": 2
+  }
+}

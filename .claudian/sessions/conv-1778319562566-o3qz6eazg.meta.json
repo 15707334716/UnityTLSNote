@@ -1,0 +1,23 @@
+{
+  "id": "conv-1778319562566-o3qz6eazg",
+  "providerId": "claude",
+  "title": "Fix imported Markdown for Obsidian",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778319562566,
+  "updatedAt": 1778320561279,
+  "lastResponseAt": 1778320545887,
+  "sessionId": "f03e6aff-a05e-4a25-946c-e692c803b6ad",
+  "providerState": {
+    "providerSessionId": "f03e6aff-a05e-4a25-946c-e692c803b6ad"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 468,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 35840,
+    "contextWindow": 200000,
+    "contextTokens": 36308,
+    "percentage": 18,
+    "contextWindowIsAuthoritative": true
+  }
+}

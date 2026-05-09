@@ -1,0 +1,23 @@
+{
+  "id": "conv-1778317796753-0thwx69as",
+  "providerId": "claude",
+  "title": "Create note file organization rules",
+  "titleGenerationStatus": "success",
+  "createdAt": 1778317796753,
+  "updatedAt": 1778319378174,
+  "lastResponseAt": 1778318977947,
+  "sessionId": "f8653ac4-cb3a-4594-bfb0-859d88dc6eaf",
+  "providerState": {
+    "providerSessionId": "f8653ac4-cb3a-4594-bfb0-859d88dc6eaf"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 62,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 71552,
+    "contextWindow": 200000,
+    "contextTokens": 71614,
+    "percentage": 36,
+    "contextWindowIsAuthoritative": true
+  }
+}

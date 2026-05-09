@@ -1,0 +1,28 @@
+# === Obsidian ===
+# 工作区状态（频繁变动，个人化）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# 插件代码（体积大，可通过 community-plugins.json 还原）
+.obsidian/plugins/
+
+# 主题（同上，可通过社区主题名还原）
+.obsidian/themes/
+
+# 回收站
+.trash/
+
+# === 系统文件 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 临时文件 ===
+*.tmp
+*.bak
+*.swp
+*~
+
+# === Node / 开发相关 ===
+node_modules/
+.env
